@@ -1,7 +1,12 @@
-Timed World Modifiers
+Timed World Modifiers library
+=============================
+
+* Version 0.1
+* Licence LGPLv2 or, at your discretion, any later version.
 
 Twmlib (Timed World Modifier) adds a kind of environmental ABM that could be triggered on a very wide range of nodes but only a few at a time.
 See twmlib_api.txt for documentation.
+
 
 Licence
 -------
@@ -18,6 +23,8 @@ GNU Lesser General Public License for more details.
 
 https://www.gnu.org/licenses/licenses.html#LGPL
 
+
 Authors of source code
 ----------------------
+
 Karamel
